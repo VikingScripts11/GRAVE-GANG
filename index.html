@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRAVE GANG SINNERS</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #000;
+      color: #c00000;
+      font-family: Georgia, serif;
+    }
+
+    .topbar {
+      background: #d10000;
+      color: #000;
+      text-align: center;
+      padding: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+
+    .title {
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+
+    .title h1 {
+      margin: 0;
+      font-size: 56px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .title p {
+      margin-top: 10px;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      color: #880000;
+    }
+
+    /* TOP LINKS BAR */
+    .links-bar {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding: 20px;
+      border-top: 1px solid #220000;
+      border-bottom: 1px solid #220000;
+    }
+
+    .links-bar a {
+      color: #c00000;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 14px;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.3s;
+    }
+
+    .links-bar a:hover {
+      border-bottom: 1px solid #c00000;
+    }
+
+    .split {
+      display: flex;
+      min-height: 70vh;
+      border-top: 1px solid #220000;
+    }
+
+    .panel {
+      flex: 1;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .panel.left {
+      border-right: 1px solid #220000;
+    }
+
+    .name {
+      font-size: 40px;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .links a {
+      color: #c00000;
+      text-decoration: none;
+      border: 1px solid #330000;
+      padding: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background: #1a0000;
+    }
+
+    @media (max-width: 768px) {
+      .split {
+        flex-direction: column;
+      }
+      .panel.left {
+        border-right: none;
+        border-bottom: 1px solid #220000;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">WE'VE BEEN WAITING FOR YOU...</div>
+
+  <div class="title">
+    <h1>GRAVE GANG SINNERS </h1>
+    <p>prawdziwi żniwiarze • underground • project grave gang</p>
+  </div>
+
+  <!-- TOP LINKS -->
+    <!-- TOP LINKS -->
+  <div class="links-bar">
+    <a href="https://www.instagram.com/gravegang.sinners/" target="_blank">Instagram</a>
+  </div>
+
+  <div class="split">
+
+    <!-- NIKODEM -->
+    <div class="panel left">
+      <div class="name">NIKODEM</div>
+      <div class="links">
+        <a href="https://soundcloud.com/nikodem-s-628122885" target="_blank">SoundCloud</a>
+        <a href="https://www.instagram.com/nikodemjsw/" target="_blank">Instagram</a>
+      </div>
+    </div>
+
+    <!-- WIATRUFKA -->
+    <div class="panel">
+      <div class="name">WIATRUFKA</div>
+      <div class="links">
+        <a href="https://soundcloud.com/wiatrufka-grikson" target="_blank">SoundCloud</a>
+        <a href="https://www.instagram.com/wiatrufka__/" target="_blank">Instagram</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
